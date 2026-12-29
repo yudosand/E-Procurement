@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Procurement — Integrated Procurement Management System</title>
+  <meta name="description" content="Prototype UI sistem E-Procurement: pengadaan terintegrasi dari perencanaan sampai pembayaran." />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <div class="layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-brand">
+        <span class="brand-mark"><i class="bi bi-bag-check-fill"></i></span>
+        <div class="brand-text">
+          <strong>E-Procurement</strong>
+          <small>Procurement Suite</small>
+        </div>
+      </div>
+      <nav class="sidebar-nav" id="nav"></nav>
+      <div class="sidebar-foot">
+        <span class="badge-proto">Prototype UI</span>
+        <small>Data contoh · non-fungsional</small>
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="backdrop"></div>
+
+    <!-- MAIN -->
+    <div class="main">
+      <header class="topbar">
+        <button class="btn btn-icon d-lg-none" id="menuBtn" aria-label="Menu"><i class="bi bi-list"></i></button>
+        <div class="topbar-title">
+          <small id="crumb">Modul 01</small>
+          <h1 id="pageTitle">Dashboard</h1>
+        </div>
+        <div class="topbar-actions">
+          <div class="role-switch">
+            <i class="bi bi-person-badge"></i>
+            <select id="roleSelect" class="form-select form-select-sm" aria-label="Pilih role"></select>
+          </div>
+          <button class="btn btn-icon" aria-label="Notifikasi"><i class="bi bi-bell"></i><span class="dot"></span></button>
+          <div class="user-chip"><span class="avatar">YS</span><span class="d-none d-md-inline">Yudo S.</span></div>
+        </div>
+      </header>
+
+      <main class="view" id="view">
+        <div class="loading"><div class="spinner-border text-secondary" role="status"></div></div>
+      </main>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

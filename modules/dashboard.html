@@ -1,0 +1,82 @@
+<div class="page-head">
+  <div>
+    <div class="lead">Ringkasan pengadaan tahun berjalan — semua divisi.</div>
+  </div>
+  <div class="actions">
+    <select class="form-select form-select-sm btn-soft" style="width:auto"><option>Tahun 2026</option><option>Tahun 2025</option></select>
+    <button class="btn btn-soft btn-sm"><i class="bi bi-download"></i> Ekspor</button>
+  </div>
+</div>
+
+<div class="stat-grid">
+  <div class="stat"><div class="ic ic-navy"><i class="bi bi-cash-coin"></i></div>
+    <div class="lab">Total Nilai Pengadaan</div><div class="val">Rp 12,4 M</div>
+    <div class="delta up"><i class="bi bi-arrow-up-short"></i> 8,2% vs tahun lalu</div></div>
+  <div class="stat"><div class="ic ic-green"><i class="bi bi-wallet2"></i></div>
+    <div class="lab">Realisasi Anggaran</div><div class="val">68%</div>
+    <div class="delta"><span class="text-muted">Rp 12,4 M / Rp 18,2 M</span></div></div>
+  <div class="stat"><div class="ic ic-accent"><i class="bi bi-hourglass-split"></i></div>
+    <div class="lab">Menunggu Persetujuan</div><div class="val">14</div>
+    <div class="delta down"><i class="bi bi-dot"></i> 3 mendekati SLA</div></div>
+  <div class="stat"><div class="ic ic-blue"><i class="bi bi-people"></i></div>
+    <div class="lab">Vendor Aktif</div><div class="val">128</div>
+    <div class="delta up"><i class="bi bi-arrow-up-short"></i> 6 vendor baru</div></div>
+</div>
+
+<div class="grid-2" style="margin-bottom:18px;">
+  <div class="card-soft">
+    <div class="card-h"><h3>Nilai Pengadaan per Bulan</h3><span class="sub">6 bulan terakhir</span></div>
+    <div class="card-b"><div style="height:260px"><canvas id="chartValue"></canvas></div></div>
+  </div>
+  <div class="card-soft">
+    <div class="card-h"><h3>Status Pengadaan</h3></div>
+    <div class="card-b"><div style="height:260px"><canvas id="chartStatus"></canvas></div></div>
+  </div>
+</div>
+
+<div class="card-soft" style="margin-bottom:18px;">
+  <div class="card-h"><h3>Alur Pengadaan Aktif</h3><span class="sub">Contoh: pengadaan laptop divisi IT</span></div>
+  <div class="card-b">
+    <div class="flow">
+      <div class="step done"><div class="s-no">01</div><div class="s-t">Planning</div></div>
+      <div class="step done"><div class="s-no">02</div><div class="s-t">Requisition</div></div>
+      <div class="step done"><div class="s-no">03</div><div class="s-t">Approval</div></div>
+      <div class="step active"><div class="s-no">04</div><div class="s-t">RFQ / Tender</div></div>
+      <div class="step"><div class="s-no">05</div><div class="s-t">Bid Evaluation</div></div>
+      <div class="step"><div class="s-no">06</div><div class="s-t">PO / Contract</div></div>
+      <div class="step"><div class="s-no">07</div><div class="s-t">Receipt</div></div>
+      <div class="step"><div class="s-no">08</div><div class="s-t">Invoice</div></div>
+    </div>
+  </div>
+</div>
+
+<div class="grid-2-even">
+  <div class="card-soft">
+    <div class="card-h"><h3>PR Terbaru</h3><a class="sub ms-auto" href="#purchase-requisition">Lihat semua</a></div>
+    <div class="table-wrap">
+      <table class="ep">
+        <thead><tr><th>No. PR</th><th>Divisi</th><th class="num">Estimasi</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">PR-2026-0481</td><td>IT</td><td class="num">Rp 240 jt</td><td><span class="pill p-amber">Approval</span></td></tr>
+          <tr><td class="mono">PR-2026-0480</td><td>Operasional</td><td class="num">Rp 85 jt</td><td><span class="pill p-green">Disetujui</span></td></tr>
+          <tr><td class="mono">PR-2026-0479</td><td>Marketing</td><td class="num">Rp 52 jt</td><td><span class="pill p-blue">RFQ</span></td></tr>
+          <tr><td class="mono">PR-2026-0478</td><td>HR</td><td class="num">Rp 18 jt</td><td><span class="pill p-red">Revisi</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+  <div class="card-soft">
+    <div class="card-h"><h3>Kontrak Jatuh Tempo</h3><a class="sub ms-auto" href="#contract">Lihat semua</a></div>
+    <div class="table-wrap">
+      <table class="ep">
+        <thead><tr><th>No. Kontrak</th><th>Vendor</th><th>Berakhir</th><th>Sisa</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">KTR-2025-112</td><td>PT Mitra Teknologi</td><td>12 Jan 2027</td><td><span class="pill p-red">14 hari</span></td></tr>
+          <tr><td class="mono">KTR-2025-098</td><td>CV Sumber Jaya</td><td>28 Jan 2027</td><td><span class="pill p-amber">30 hari</span></td></tr>
+          <tr><td class="mono">KTR-2025-076</td><td>PT Andalan Logistik</td><td>15 Feb 2027</td><td><span class="pill p-amber">48 hari</span></td></tr>
+          <tr><td class="mono">KTR-2025-064</td><td>PT Cipta Sarana</td><td>09 Mar 2027</td><td><span class="pill p-green">70 hari</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

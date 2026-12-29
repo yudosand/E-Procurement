@@ -1,0 +1,68 @@
+<div class="page-head">
+  <div><div class="lead">Pembuatan PO dari hasil RFQ/tender sampai pengiriman & monitoring.</div></div>
+  <div class="actions">
+    <button class="btn btn-soft btn-sm"><i class="bi bi-arrow-repeat"></i> Dari RFQ/Tender</button>
+    <button class="btn btn-accent btn-sm"><i class="bi bi-plus-lg"></i> Buat PO</button>
+  </div>
+</div>
+
+<div class="stat-grid">
+  <div class="stat"><div class="ic ic-navy"><i class="bi bi-receipt"></i></div><div class="lab">PO Aktif</div><div class="val">42</div></div>
+  <div class="stat"><div class="ic ic-amber"><i class="bi bi-hourglass-split"></i></div><div class="lab">Menunggu Persetujuan</div><div class="val">7</div></div>
+  <div class="stat"><div class="ic ic-blue"><i class="bi bi-truck"></i></div><div class="lab">Dalam Pengiriman</div><div class="val">11</div></div>
+  <div class="stat"><div class="ic ic-green"><i class="bi bi-check2-circle"></i></div><div class="lab">Selesai (bulan ini)</div><div class="val">29</div></div>
+</div>
+
+<div class="card-soft" style="margin-bottom:18px;">
+  <div class="card-h"><h3>Daftar Purchase Order</h3><span class="sub ms-auto">Menampilkan 5 dari 42</span></div>
+  <div class="table-wrap">
+    <table class="ep">
+      <thead><tr><th>No. PO</th><th>Vendor</th><th>Referensi</th><th class="num">Nilai</th><th>Pengiriman</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        <tr><td class="mono">PO-2026-0215</td><td>PT Mitra Teknologi</td><td class="mono">RFQ-0051</td><td class="num">Rp 198 jt</td><td>05 Jan 2027</td><td><span class="pill p-amber">Approval</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-printer"></i></button></td></tr>
+        <tr><td class="mono">PO-2026-0214</td><td>CV Sumber Jaya</td><td class="mono">RFQ-0049</td><td class="num">Rp 76 jt</td><td>30 Des 2026</td><td><span class="pill p-blue">Dikirim</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-printer"></i></button></td></tr>
+        <tr><td class="mono">PO-2026-0213</td><td>PT Andalan Logistik</td><td class="mono">TND-0012</td><td class="num">Rp 540 jt</td><td>02 Jan 2027</td><td><span class="pill p-blue">Dikirim</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-printer"></i></button></td></tr>
+        <tr><td class="mono">PO-2026-0212</td><td>PT Cipta Sarana</td><td class="mono">RFQ-0047</td><td class="num">Rp 44 jt</td><td>28 Des 2026</td><td><span class="pill p-green">Selesai</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-printer"></i></button></td></tr>
+        <tr><td class="mono">PO-2026-0211</td><td>UD Berkah Mandiri</td><td class="mono">RFQ-0045</td><td class="num">Rp 31 jt</td><td>26 Des 2026</td><td><span class="pill p-red">Dibatalkan</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-printer"></i></button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="grid-2">
+  <div class="card-soft">
+    <div class="card-h"><h3>Detail PO-2026-0215</h3><span class="sub ms-auto"><span class="pill p-amber">Approval</span></span></div>
+    <div class="table-wrap">
+      <table class="ep">
+        <thead><tr><th>Item</th><th class="num">Qty</th><th class="num">Harga</th><th class="num">Subtotal</th></tr></thead>
+        <tbody>
+          <tr><td>Laptop 14" i7 16GB</td><td class="num">15</td><td class="num">Rp 11,8 jt</td><td class="num">Rp 177 jt</td></tr>
+          <tr><td>Docking station</td><td class="num">15</td><td class="num">Rp 1,1 jt</td><td class="num">Rp 16,5 jt</td></tr>
+        </tbody>
+        <tfoot>
+          <tr><td colspan="3" class="num" style="color:var(--muted)">Subtotal</td><td class="num">Rp 193,5 jt</td></tr>
+          <tr><td colspan="3" class="num" style="color:var(--muted)">PPN 11%</td><td class="num">Rp 21,3 jt</td></tr>
+          <tr><td colspan="3" class="num"><strong>Total</strong></td><td class="num"><strong>Rp 214,8 jt</strong></td></tr>
+        </tfoot>
+      </table>
+    </div>
+  </div>
+  <div class="card-soft">
+    <div class="card-h"><h3>Ketentuan & Status</h3></div>
+    <div class="card-b">
+      <div class="d-flex flex-column gap-3">
+        <div><div class="form-label">Ketentuan pembayaran</div><div>30 hari setelah BAST (termin net-30)</div></div>
+        <div><div class="form-label">Jadwal pengiriman</div><div>05 Januari 2027 · ke Gudang Pusat</div></div>
+        <div><div class="form-label">Status monitoring</div>
+          <div class="flow mt-1">
+            <div class="step done"><div class="s-no">1</div><div class="s-t">Dibuat</div></div>
+            <div class="step active"><div class="s-no">2</div><div class="s-t">Approval</div></div>
+            <div class="step"><div class="s-no">3</div><div class="s-t">Dikirim ke vendor</div></div>
+            <div class="step"><div class="s-no">4</div><div class="s-t">Diterima</div></div>
+          </div>
+        </div>
+        <div class="d-flex gap-2"><button class="btn btn-accent btn-sm"><i class="bi bi-printer"></i> Cetak PO</button><button class="btn btn-soft btn-sm"><i class="bi bi-file-earmark-excel"></i> Ekspor</button></div>
+      </div>
+    </div>
+  </div>
+</div>

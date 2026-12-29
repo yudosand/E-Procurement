@@ -1,0 +1,51 @@
+<div class="page-head">
+  <div><div class="lead">Penerimaan barang & penyelesaian jasa, verifikasi PO, dan BAST.</div></div>
+  <div class="actions">
+    <button class="btn btn-soft btn-sm"><i class="bi bi-box-seam"></i> Retur</button>
+    <button class="btn btn-accent btn-sm"><i class="bi bi-plus-lg"></i> Catat Penerimaan</button>
+  </div>
+</div>
+
+<div class="stat-grid">
+  <div class="stat"><div class="ic ic-blue"><i class="bi bi-truck"></i></div><div class="lab">Menunggu Diterima</div><div class="val">11</div></div>
+  <div class="stat"><div class="ic ic-green"><i class="bi bi-check2-circle"></i></div><div class="lab">Diterima Lengkap</div><div class="val">29</div></div>
+  <div class="stat"><div class="ic ic-amber"><i class="bi bi-slash-circle"></i></div><div class="lab">Diterima Sebagian</div><div class="val">5</div></div>
+  <div class="stat"><div class="ic ic-red"><i class="bi bi-exclamation-triangle"></i></div><div class="lab">Ketidaksesuaian</div><div class="val">3</div></div>
+</div>
+
+<div class="card-soft" style="margin-bottom:18px;">
+  <div class="card-h"><h3>Penerimaan Barang & Jasa</h3><span class="sub ms-auto">Terkait PO</span></div>
+  <div class="table-wrap">
+    <table class="ep">
+      <thead><tr><th>No. GR</th><th>Ref. PO</th><th>Vendor</th><th>Tanggal</th><th>Pemeriksaan</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        <tr><td class="mono">GR-2026-0188</td><td class="mono">PO-2026-0214</td><td>CV Sumber Jaya</td><td>29 Des 2026</td><td><span class="pill p-green">Lulus QC</span></td><td><span class="pill p-green">Lengkap</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-file-earmark-check"></i> BAST</button></td></tr>
+        <tr><td class="mono">GR-2026-0187</td><td class="mono">PO-2026-0213</td><td>PT Andalan Logistik</td><td>28 Des 2026</td><td><span class="pill p-amber">Cek kualitas</span></td><td><span class="pill p-amber">Sebagian</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-file-earmark-check"></i> BAST</button></td></tr>
+        <tr><td class="mono">GR-2026-0186</td><td class="mono">PO-2026-0210</td><td>PT Graha Prima</td><td>27 Des 2026</td><td><span class="pill p-red">Tidak sesuai</span></td><td><span class="pill p-red">Retur</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-arrow-return-left"></i> Retur</button></td></tr>
+        <tr><td class="mono">GR-2026-0185</td><td class="mono">PO-2026-0212</td><td>PT Cipta Sarana</td><td>26 Des 2026</td><td><span class="pill p-green">Lulus QC</span></td><td><span class="pill p-green">Lengkap</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-file-earmark-check"></i> BAST</button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card-soft">
+  <div class="card-h"><h3><i class="bi bi-clipboard-check text-warning"></i> Pemeriksaan Penerimaan — PO-2026-0213</h3></div>
+  <div class="card-b">
+    <div class="table-wrap">
+      <table class="ep">
+        <thead><tr><th>Item</th><th class="num">Qty PO</th><th class="num">Qty Diterima</th><th>Kondisi</th><th>Catatan</th></tr></thead>
+        <tbody>
+          <tr><td>Rak gudang heavy-duty</td><td class="num">40</td><td class="num">40</td><td><span class="pill p-green">Baik</span></td><td>—</td></tr>
+          <tr><td>Pallet plastik</td><td class="num">120</td><td class="num">100</td><td><span class="pill p-amber">Kurang 20</span></td><td>Sisa menyusul</td></tr>
+          <tr><td>Hand pallet</td><td class="num">6</td><td class="num">6</td><td><span class="pill p-green">Baik</span></td><td>—</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="form-grid mt-3">
+      <div><div class="form-label">Jenis penerimaan</div><select class="form-select"><option>Sebagian</option><option>Keseluruhan</option></select></div>
+      <div><div class="form-label">Dokumentasi (foto/surat jalan)</div><input class="form-control" type="file" /></div>
+      <div class="full"><div class="form-label">Catatan ketidaksesuaian</div><textarea class="form-control" rows="2" placeholder="Jelaskan selisih/kerusakan bila ada…"></textarea></div>
+    </div>
+    <div class="d-flex gap-2 mt-3"><button class="btn btn-accent btn-sm"><i class="bi bi-check-lg"></i> Terbitkan BAST</button><button class="btn btn-soft btn-sm">Simpan</button></div>
+  </div>
+</div>

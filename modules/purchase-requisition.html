@@ -1,0 +1,50 @@
+<div class="page-head">
+  <div><div class="lead">Pengajuan kebutuhan barang & jasa per unit kerja, dengan penomoran otomatis.</div></div>
+  <div class="actions">
+    <button class="btn btn-soft btn-sm"><i class="bi bi-funnel"></i> Filter</button>
+    <button class="btn btn-accent btn-sm"><i class="bi bi-plus-lg"></i> Buat PR</button>
+  </div>
+</div>
+
+<div class="stat-grid">
+  <div class="stat"><div class="ic ic-navy"><i class="bi bi-file-earmark-text"></i></div><div class="lab">Total PR (bulan ini)</div><div class="val">37</div></div>
+  <div class="stat"><div class="ic ic-amber"><i class="bi bi-hourglass-split"></i></div><div class="lab">Menunggu Persetujuan</div><div class="val">9</div></div>
+  <div class="stat"><div class="ic ic-green"><i class="bi bi-check2-circle"></i></div><div class="lab">Disetujui</div><div class="val">24</div></div>
+  <div class="stat"><div class="ic ic-red"><i class="bi bi-arrow-counterclockwise"></i></div><div class="lab">Perlu Revisi</div><div class="val">4</div></div>
+</div>
+
+<div class="card-soft" style="margin-bottom:18px;">
+  <div class="card-h"><h3>Daftar Purchase Requisition</h3><span class="sub ms-auto">Menampilkan 6 dari 37</span></div>
+  <div class="table-wrap">
+    <table class="ep">
+      <thead><tr><th>No. PR</th><th>Judul</th><th>Divisi</th><th>Prioritas</th><th class="num">Estimasi</th><th>Tanggal</th><th>Status</th><th></th></tr></thead>
+      <tbody>
+        <tr><td class="mono">PR-2026-0481</td><td>Pengadaan 20 unit laptop</td><td>IT</td><td><span class="pill p-red">Tinggi</span></td><td class="num">Rp 240 jt</td><td>24 Des 2026</td><td><span class="pill p-amber">Approval L2</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-eye"></i></button></td></tr>
+        <tr><td class="mono">PR-2026-0480</td><td>ATK & perlengkapan kantor Q1</td><td>Operasional</td><td><span class="pill p-muted">Sedang</span></td><td class="num">Rp 85 jt</td><td>23 Des 2026</td><td><span class="pill p-green">Disetujui</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-eye"></i></button></td></tr>
+        <tr><td class="mono">PR-2026-0479</td><td>Jasa produksi materi kampanye</td><td>Marketing</td><td><span class="pill p-muted">Sedang</span></td><td class="num">Rp 52 jt</td><td>22 Des 2026</td><td><span class="pill p-blue">Lanjut RFQ</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-eye"></i></button></td></tr>
+        <tr><td class="mono">PR-2026-0478</td><td>Pelatihan karyawan baru</td><td>HR</td><td><span class="pill p-muted">Rendah</span></td><td class="num">Rp 18 jt</td><td>21 Des 2026</td><td><span class="pill p-red">Revisi</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-eye"></i></button></td></tr>
+        <tr><td class="mono">PR-2026-0477</td><td>Sewa kendaraan operasional</td><td>Operasional</td><td><span class="pill p-red">Tinggi</span></td><td class="num">Rp 320 jt</td><td>20 Des 2026</td><td><span class="pill p-amber">Approval L1</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-eye"></i></button></td></tr>
+        <tr><td class="mono">PR-2026-0476</td><td>Lisensi software desain</td><td>IT</td><td><span class="pill p-muted">Sedang</span></td><td class="num">Rp 44 jt</td><td>19 Des 2026</td><td><span class="pill p-green">Disetujui</span></td><td><button class="btn btn-soft btn-sm"><i class="bi bi-eye"></i></button></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card-soft">
+  <div class="card-h"><h3><i class="bi bi-plus-circle text-warning"></i> Form Pengajuan PR</h3><span class="sub">No. PR dibuat otomatis saat disimpan</span></div>
+  <div class="card-b">
+    <div class="form-grid">
+      <div><div class="form-label">Judul pengajuan</div><input class="form-control" placeholder="mis. Pengadaan 20 unit laptop" /></div>
+      <div><div class="form-label">Divisi / unit kerja</div><select class="form-select"><option>IT</option><option>Operasional</option><option>Marketing</option><option>HR</option><option>Finance</option></select></div>
+      <div><div class="form-label">Kategori</div><select class="form-select"><option>Barang</option><option>Jasa</option></select></div>
+      <div><div class="form-label">Prioritas</div><select class="form-select"><option>Rendah</option><option>Sedang</option><option>Tinggi</option></select></div>
+      <div class="full"><div class="form-label">Spesifikasi & kuantitas</div><textarea class="form-control" rows="3" placeholder="Rincikan item, spesifikasi teknis, dan jumlah…"></textarea></div>
+      <div><div class="form-label">Estimasi harga (Rp)</div><input class="form-control" placeholder="240.000.000" /><div class="help">Dipakai untuk menentukan jalur persetujuan.</div></div>
+      <div><div class="form-label">Dokumen pendukung</div><input class="form-control" type="file" /><div class="help">PDF, XLSX, atau gambar.</div></div>
+    </div>
+    <div class="d-flex gap-2 mt-3">
+      <button class="btn btn-accent btn-sm"><i class="bi bi-send"></i> Ajukan</button>
+      <button class="btn btn-soft btn-sm">Simpan draf</button>
+    </div>
+  </div>
+</div>

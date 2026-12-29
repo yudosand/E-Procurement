@@ -1,0 +1,62 @@
+<div class="page-head">
+  <div><div class="lead">Registrasi tagihan vendor, three-way matching, dan status pembayaran.</div></div>
+  <div class="actions">
+    <button class="btn btn-soft btn-sm"><i class="bi bi-funnel"></i> Filter</button>
+    <button class="btn btn-accent btn-sm"><i class="bi bi-plus-lg"></i> Registrasi Tagihan</button>
+  </div>
+</div>
+
+<div class="stat-grid">
+  <div class="stat"><div class="ic ic-navy"><i class="bi bi-cash-stack"></i></div><div class="lab">Total Tagihan (bulan ini)</div><div class="val">Rp 2,1 M</div></div>
+  <div class="stat"><div class="ic ic-amber"><i class="bi bi-hourglass-split"></i></div><div class="lab">Menunggu Verifikasi</div><div class="val">8</div></div>
+  <div class="stat"><div class="ic ic-red"><i class="bi bi-calendar-x"></i></div><div class="lab">Jatuh Tempo ≤ 7 Hari</div><div class="val">4</div></div>
+  <div class="stat"><div class="ic ic-green"><i class="bi bi-check2-circle"></i></div><div class="lab">Sudah Dibayar</div><div class="val">Rp 1,4 M</div></div>
+</div>
+
+<div class="card-soft" style="margin-bottom:18px;">
+  <div class="card-h"><h3>Daftar Invoice</h3><span class="sub ms-auto">Menampilkan 5 dari 31</span></div>
+  <div class="table-wrap">
+    <table class="ep">
+      <thead><tr><th>No. Invoice</th><th>Vendor</th><th>Ref. PO</th><th class="num">Nilai</th><th>Jatuh Tempo</th><th>Matching</th><th>Pembayaran</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">INV-7781</td><td>CV Sumber Jaya</td><td class="mono">PO-2026-0214</td><td class="num">Rp 76 jt</td><td>12 Jan 2027</td><td><span class="pill p-green">Cocok 3/3</span></td><td><span class="pill p-amber">Terjadwal</span></td></tr>
+        <tr><td class="mono">INV-7780</td><td>PT Cipta Sarana</td><td class="mono">PO-2026-0212</td><td class="num">Rp 44 jt</td><td>05 Jan 2027</td><td><span class="pill p-green">Cocok 3/3</span></td><td><span class="pill p-green">Dibayar</span></td></tr>
+        <tr><td class="mono">INV-7779</td><td>PT Andalan Logistik</td><td class="mono">PO-2026-0213</td><td class="num">Rp 540 jt</td><td>18 Jan 2027</td><td><span class="pill p-amber">Selisih qty</span></td><td><span class="pill p-muted">Ditahan</span></td></tr>
+        <tr><td class="mono">INV-7778</td><td>PT Graha Prima</td><td class="mono">PO-2026-0210</td><td class="num">Rp 62 jt</td><td>02 Jan 2027</td><td><span class="pill p-red">Tidak cocok</span></td><td><span class="pill p-red">Ditolak</span></td></tr>
+        <tr><td class="mono">INV-7777</td><td>UD Berkah Mandiri</td><td class="mono">PO-2026-0208</td><td class="num">Rp 28 jt</td><td>29 Des 2026</td><td><span class="pill p-green">Cocok 3/3</span></td><td><span class="pill p-green">Dibayar</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="card-soft">
+  <div class="card-h"><h3><i class="bi bi-diagram-3 text-warning"></i> Three-Way Matching — INV-7779</h3><span class="sub ms-auto">PO · Penerimaan · Invoice</span></div>
+  <div class="card-b">
+    <div class="grid-2-even" style="gap:12px;">
+      <div class="card-soft"><div class="card-b" style="padding:14px;">
+        <div class="form-label">Purchase Order</div><div class="mono">PO-2026-0213</div>
+        <div class="d-flex justify-content-between mt-2" style="font-size:13px;"><span class="text-muted">Qty</span><span>166 unit</span></div>
+        <div class="d-flex justify-content-between" style="font-size:13px;"><span class="text-muted">Nilai</span><span>Rp 540 jt</span></div>
+      </div></div>
+      <div class="card-soft"><div class="card-b" style="padding:14px;">
+        <div class="form-label">Goods Receipt</div><div class="mono">GR-2026-0187</div>
+        <div class="d-flex justify-content-between mt-2" style="font-size:13px;"><span class="text-muted">Qty diterima</span><span class="text-warning fw-semibold">146 unit</span></div>
+        <div class="d-flex justify-content-between" style="font-size:13px;"><span class="text-muted">Status</span><span>Sebagian</span></div>
+      </div></div>
+      <div class="card-soft"><div class="card-b" style="padding:14px;">
+        <div class="form-label">Invoice</div><div class="mono">INV-7779</div>
+        <div class="d-flex justify-content-between mt-2" style="font-size:13px;"><span class="text-muted">Qty ditagih</span><span class="text-danger fw-semibold">166 unit</span></div>
+        <div class="d-flex justify-content-between" style="font-size:13px;"><span class="text-muted">Nilai</span><span>Rp 540 jt</span></div>
+      </div></div>
+      <div class="card-soft" style="background:var(--amber-soft);border-color:#f0d9a8;"><div class="card-b" style="padding:14px;">
+        <div class="form-label">Hasil Matching</div>
+        <div class="d-flex align-items-center gap-2 mt-1"><i class="bi bi-exclamation-triangle-fill text-warning fs-5"></i>
+          <div style="font-size:12.5px;">Qty invoice (166) &gt; qty diterima (146). Tagihan <strong>ditahan</strong> sampai sisa barang diterima atau tagihan direvisi.</div></div>
+      </div></div>
+    </div>
+    <div class="d-flex gap-2 mt-3">
+      <button class="btn btn-soft btn-sm"><i class="bi bi-arrow-counterclockwise"></i> Minta Revisi Tagihan</button>
+      <button class="btn btn-soft btn-sm"><i class="bi bi-pause-circle"></i> Tahan Pembayaran</button>
+    </div>
+  </div>
+</div>
